@@ -1,0 +1,20 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/customers/route": "app/api/customers/route.js",
+  "/api/notifications/route": "app/api/notifications/route.js",
+  "/api/ai/copilot/route": "app/api/ai/copilot/route.js",
+  "/api/ai/ocr/route": "app/api/ai/ocr/route.js",
+  "/api/shipments/[id]/approvals/route": "app/api/shipments/[id]/approvals/route.js",
+  "/api/shipments/[id]/documents/route": "app/api/shipments/[id]/documents/route.js",
+  "/api/shipments/[id]/notifications/route": "app/api/shipments/[id]/notifications/route.js",
+  "/api/shipments/[id]/payments/route": "app/api/shipments/[id]/payments/route.js",
+  "/api/shipments/[id]/messages/route": "app/api/shipments/[id]/messages/route.js",
+  "/api/shipments/[id]/route": "app/api/shipments/[id]/route.js",
+  "/api/shipments/[id]/tasks/route": "app/api/shipments/[id]/tasks/route.js",
+  "/api/shipments/[id]/tickets/route": "app/api/shipments/[id]/tickets/route.js",
+  "/api/templates/route": "app/api/templates/route.js",
+  "/api/shipments/route": "app/api/shipments/route.js",
+  "/api/users/route": "app/api/users/route.js",
+  "/shipments/[id]/page": "app/shipments/[id]/page.js",
+  "/page": "app/page.js"
+}
